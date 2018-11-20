@@ -31,8 +31,8 @@ wget [option]… [URL]… | Wget will simply download all the URLs specified on 
 setxkbmap [languaje] | sets the keyboard layout for the current X session only. Exp setxkbmap es
 macchanger -m [mac] | change mac
 macchanger -r | random mac
-whois -h HOST-p PORT -aCFHlLMmrRSVx -g SOURCE:FIRST-LAST -i ATTR -S SOURCE -T TYPE object |  query that store the registered users of an Internet resource, such as a domain name or an IP address block 
-
+whois -h HOST-p PORT -a CFHlLMmrRSVx -g SOURCE:FIRST-LAST -i ATTR -S SOURCE -T TYPE object |  query that store the registered users of an Internet resource, such as a domain name or an IP address block | Online find f.e http://whois.domaintools.com
+host udemy.com | is a simple utility for performing DNS lookups. Online in web find f.e http://whois.domaintools.com
 
 
 
