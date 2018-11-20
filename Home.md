@@ -13,6 +13,7 @@ export | para poner variables de entorno en la bourne shell |  
 2> | dirige el error estandar hacia un fichero de salida |  
 history | para ver el historial de todos los comandos, para rellamar a un comando, exclamacion y num comando !12 y !! para rellamar al ultimo comando |  
 alias | nombre alternativo para un comando |  
+
 unalias | para borrar un alias |  
 bg | para mover el trabajo a background |  
 fg | para traer un trabajo a foreground |  
@@ -31,7 +32,8 @@ wget [option]… [URL]… | Wget will simply download all the URLs specified on 
 setxkbmap [languaje] | sets the keyboard layout for the current X session only. Exp setxkbmap es
 macchanger -m [mac] | change mac
 macchanger -r | random mac
-
+whois [ -h HOST ] [ -p PORT ] [ -aCFHlLMmrRSVx ] [ -g SOURCE:FIRST-LAST ] 
+      [ -i ATTR ] [ -S SOURCE ] [ -T TYPE ] object |  query that store the registered users of an Internet resource, such as a domain name or an IP address block 
 
 
 
